@@ -1,0 +1,111 @@
+.container {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  grid-template-columns: 200px auto;
+  grid-template-areas:
+    "header  header"
+    "sidebar main"
+    "footer  footer";
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f5f5f7;
+}
+
+.header {
+  grid-area: header;
+  background-color: #f5f5f7;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #f5f5f7;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 25px;
+  gap: 25px;
+}
+
+.main-content {
+  grid-area: main;
+  display: grid;
+  background-color: #ffffff;
+  border-radius: 25px;
+  gap: 25px;
+  padding: 25px;
+}
+
+.footer {
+  grid-area: footer;
+  text-align: center;
+  background-color: #f5f5f7;
+}
+
+#summary {
+  padding: 25px;
+  border-radius: 25px;
+  background-color: #f5f5f7;
+}
+
+#education {
+  padding: 25px;
+  border-radius: 25px;
+  background-color: #f5f5f7;
+}
+
+#experience {
+  padding: 25px;
+  border-radius: 25px;
+  background-color: #f5f5f7;
+}
+
+#skills {
+  padding: 25px;
+  border-radius: 25px;
+  background-color: #f5f5f7;
+}
+
+#projects {
+  padding: 25px;
+  border-radius: 25px;
+  background-color: #f5f5f7;
+}
+
+.button {
+  background-color: #0071e3;
+  color: #ffffff;
+  font: 16px;
+  text-decoration: none;
+  display: inline-block;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 980px;
+}
+
+.sidebar-buttons {
+  list-style: none;
+  margin: 25px 0;
+}
+
+.skills-row {
+  display: flex;
+  gap: 25px;
+}
+
+.projects-row {
+  display: flex;
+  gap: 25px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.footer-buttons {
+  margin: 25px auto 0;
+}
